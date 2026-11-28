@@ -1,0 +1,23 @@
+# Датасеты
+*.npz
+!data/shared_indices.npz
+
+# Веса нейросети
+*.pth
+*.pt
+*.ckpt
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Временные файлы
+__pycache__/
+.ipynb_checkpoints/
+
+# Настройки среды
+.idea/
+.vscode/
+
+# Секреты
+.env
