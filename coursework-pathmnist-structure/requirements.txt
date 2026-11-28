@@ -1,0 +1,11 @@
+# Предварительные зависимости. Зафиксировать версии после настройки.
+numpy
+scipy
+matplotlib
+pandas
+opencv-python
+scikit-image
+scikit-learn
+jupyter
+medmnist
+# PyTorch и torchvision: подходящая сборка CUDA с https://pytorch.org/get-started/locally/
