@@ -1,0 +1,2 @@
+Method,Split,Resolution,Accuracy,Macro-F1 (95% CI),Balanced Accuracy (95% CI),Training time (s),Preparation (s),Inference (s),Postprocessing (s),Hardware
+SimpleCNN,Test,128,0.9296657381615598,0.9045 [0.8962; 0.9121],0.9076 [0.9000; 0.9149],1360.1387872998603,1.1088137982878834,1.969013700960204,0.057324100052937865,NVIDIA RTX 5060 Ti 16 GB
